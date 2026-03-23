@@ -9,3 +9,6 @@ console.log(footer);
 
 const payment = "Integrate the payment gateway";
 console.log(payment);
+
+const upi = "Integrate upi ";
+console.log(upi);
